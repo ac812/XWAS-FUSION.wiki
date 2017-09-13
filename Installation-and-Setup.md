@@ -38,7 +38,7 @@ There should be one file for each chromosome and the file names should be `expre
 | cg00000165 | 1   | 91194674  |
 | cg00000363 | 1   | 230560793 |
 | ...        | ... | ...       |  
-
+</br>
     b.  **Range locus marker**: If the marker is represented by a range of loci on the genome, such as a start position and an end position, e.g. as in genes, proteins, then the map file should have the following format:
 
 | markerID   | chr | posStart  | posEnd   |
