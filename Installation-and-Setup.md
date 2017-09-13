@@ -67,7 +67,7 @@ One file for each chromosome is required and the file names should be `map<i>.tx
 `mapDir` :  Path to the `map<i>.txt` files (as specified in step 2).  
 `genoDir` : Path to the chromsome PLINK files (as specified in step 3).  
 `ldrefDir` :  Path to the decompressed LDREF directory.  
-`pathPLINK` : Path the plink executable.
+`pathPLINK` : Path to the PLINK executable.  
 `pathGemma` :  Path the Gemma executable.  
 `pathGCTA` :  Path to the gcta executable.  
 `path_qsub` :  Path to the qsub executable (for the SGE grid - use which).  
