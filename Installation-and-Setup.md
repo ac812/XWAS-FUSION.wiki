@@ -91,4 +91,4 @@ email: alexia.cardona@mrc-epid.cam.ac.uk
 ```
 
 ### Generating weights with XWAS-FUSION:
-The current version of XWAS-FUSION uses the SGE as the scheduler for job submissions.  If you are using another scheduler please contact [Alexia Cardona](mailto::alexia.cardona@mrc-epid.cam.ac.uk).  
+The current version of XWAS-FUSION uses SGE as the scheduler for job submissions.  If you are using another scheduler please contact [Alexia Cardona](mailto::alexia.cardona@mrc-epid.cam.ac.uk).  
