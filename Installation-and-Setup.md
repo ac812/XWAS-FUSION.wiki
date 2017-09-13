@@ -31,15 +31,15 @@ There should be one file for each chromosome and the file names should be `expre
 </br>
 
 2. **Map files**:  Map files for the markers present in the `expression<i>.txt` files in (1).  
-    a.  **Single locus marker**: If the marker is represented by one position on the genome, e.g. as in SNPs, CpGs, then the map file should have the following format: 
+    *  **Single locus marker**: If the marker is represented by one position on the genome, e.g. as in SNPs, CpGs, then the map file should have the following format: 
 
 | markerID   | chr | position  |
 | ---------- | --- | --------- |
 | cg00000165 | 1   | 91194674  |
 | cg00000363 | 1   | 230560793 |
 | ...        | ... | ...       |  
-/  
-    b.  **Range locus marker**: If the marker is represented by a range of loci on the genome, such as a start position and an end position, e.g. as in genes, proteins, then the map file should have the following format:
+  
+    *  **Range locus marker**: If the marker is represented by a range of loci on the genome, such as a start position and an end position, e.g. as in genes, proteins, then the map file should have the following format:
 
 | markerID   | chr | posStart  | posEnd   |
 | ---------- | --- | --------- | -------- |
